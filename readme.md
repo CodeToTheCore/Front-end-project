@@ -1,3 +1,5 @@
+![Front-end-project banner](docs/banner.png)
+
 # Code To The Core Music Store
 
 Welcome to Code To The Core Music Store, a music-themed website built to showcase my front-end skills. This was my front-end portfolio project in the Pursuit Fellowship (November 2023).
